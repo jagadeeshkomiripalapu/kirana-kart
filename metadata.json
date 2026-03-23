@@ -1,0 +1,7 @@
+{
+  "name": "Kirana Kart",
+  "description": "A comprehensive e-commerce application for dairy, groceries, and vegetables with a powerful admin panel for managing inventory, orders, and partners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

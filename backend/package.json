@@ -1,0 +1,39 @@
+{
+  "name": "kirana-kart-backend",
+  "version": "1.0.0",
+  "description": "Production-ready backend for Kirana Kart (Node.js, Express, MongoDB, JWT, Role-based Auth, Excel export, Firebase-ready).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "lint": "echo \"No linter configured\""
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "kirana",
+    "ecommerce",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "express-validator": "^7.2.1",
+    "firebase-admin": "^12.5.0",
+    "helmet": "^7.0.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
